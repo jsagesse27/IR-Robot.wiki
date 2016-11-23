@@ -4,12 +4,16 @@
 
 ##Psuedo Code
 
-void setup() {
+**void setup() **
+
+{
   // intialize all components(IR sensor, servo, etc)
 
 }
 
-void loop() {
+**void loop()** 
+
+{
   // press the push button to activate the program 
   
   // set the IR sensor to detect if an object is (x) in/ft away 
