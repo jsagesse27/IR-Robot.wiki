@@ -4,7 +4,7 @@
 
 ##Psuedo Code
 
-**void setup() **
+**void setup()**
 
 {
   // intialize all components(IR sensor, servo, etc)
