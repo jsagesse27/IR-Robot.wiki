@@ -2,6 +2,10 @@
 
 [[https://github.com/jsagesse27/IR-Robot/blob/master/thumbnail20161114-20114-u25dty.png]]
 
+## 3D model
+[[https://github.com/jsagesse27/IR-Robot/blob/master/Robot%20chasis.stl]]
+[[https://github.com/jsagesse27/IR-Robot/blob/master/Robot%20Shield.stl]]
+
 ##Psuedo Code
 
 **void setup()** {
