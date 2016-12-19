@@ -2,9 +2,14 @@
 
 [[https://github.com/jsagesse27/IR-Robot/blob/master/thumbnail20161114-20114-u25dty.png]]
 
-## 3D model
+##3D model
 [[https://github.com/jsagesse27/IR-Robot/blob/master/Robot%20chasis.stl]]
 [[https://github.com/jsagesse27/IR-Robot/blob/master/Robot%20Shield.stl]]
+
+##Prototype
+[[https://github.com/jsagesse27/IR-Robot/blob/master/IMG_1900.JPG]]
+
+[[https://github.com/jsagesse27/IR-Robot/blob/master/IMG_1901.JPG]]
 
 ##Psuedo Code
 
@@ -34,3 +39,8 @@
 
   //if the button is pushed stop the program
 }
+
+##Final
+[[https://github.com/jsagesse27/IR-Robot/blob/master/Chasis.stl]]
+
+[[https://github.com/jsagesse27/IR-Robot/blob/master/IMG_1903.JPG]]
