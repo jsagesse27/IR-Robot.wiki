@@ -2,6 +2,8 @@
 
 [[https://github.com/jsagesse27/IR-Robot/blob/master/thumbnail20161114-20114-u25dty.png]]
 
+https://www.amazon.com/Emgreat%C2%AE-Chassis-Encoder-wheels-Battery/dp/B00GLO5SMY 
+
 ##3D model
 [[https://github.com/jsagesse27/IR-Robot/blob/master/Robot%20chasis.stl]]
 [[https://github.com/jsagesse27/IR-Robot/blob/master/Robot%20Shield.stl]]
