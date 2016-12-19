@@ -1,18 +1,12 @@
 1) Gather your materials
 
  Arduino Due
-
  IR Sensor
-
  Arduino Motor Shield
-
  Motor w/wheels (2)
-
  Battery box
-
  Wires
-
- Push Button 
+ 9V Battery
 
 Double Sided Tape 
 
