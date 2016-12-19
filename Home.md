@@ -35,19 +35,15 @@ Put the device on a flat surface, press the button to get it moving and if it de
 
 -Wires
 
--Piezo Speaker 
-
--Servo Motor (w/servo extension cable)
-
 -Battery Box
 
 -9 Volt Battery
 
--Servo Mount 
+-DC Motor w/wheel 
 
 -IR Sensor 
 
 -Arduino
 
--Push Button
+-Motor Shield
 
